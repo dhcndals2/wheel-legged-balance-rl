@@ -4,7 +4,23 @@
 
 Reinforcement-learning balance and driving policy for a two-wheel-legged robot (Flamingo Light type) in IsaacLab, checked in MuJoCo and specified for Jetson Orin Nano deployment.
 
-> 영상 추가 예정
+## 🎬 영상
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/F-gNUBWQmbg"><img src="https://img.youtube.com/vi/F-gNUBWQmbg/hqdefault.jpg" width="100%" alt="최종 주행: 오르막·내리막 15°, 계단 8 cm"></a><br>최종 주행: 오르막·내리막 15°, 계단 8 cm</td>
+<td align="center" width="50%"><a href="https://youtu.be/YPMFdc-f-O8"><img src="https://img.youtube.com/vi/YPMFdc-f-O8/hqdefault.jpg" width="100%" alt="sim2real 성공"></a><br>sim2real 성공</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/cAAqqZ0PcpY"><img src="https://img.youtube.com/vi/cAAqqZ0PcpY/hqdefault.jpg" width="100%" alt="Isaac Sim 시연"></a><br>Isaac Sim 시연</td>
+<td align="center" width="50%"><a href="https://youtu.be/3beiquOvLaA"><img src="https://img.youtube.com/vi/3beiquOvLaA/hqdefault.jpg" width="100%" alt="sim2real gap 분석"></a><br>sim2real gap 분석</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/_z2f53ovfcE"><img src="https://img.youtube.com/vi/_z2f53ovfcE/hqdefault.jpg" width="100%" alt="VLA 연동 테스트"></a><br>VLA 연동 테스트</td>
+</tr>
+</table>
+
+<sub>썸네일을 누르면 YouTube에서 재생됩니다.</sub>
 
 ## 개요
 
