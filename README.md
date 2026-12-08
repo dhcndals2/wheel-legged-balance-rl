@@ -35,12 +35,12 @@ Reinforcement-learning balance and driving policy for the two-wheel-legged patro
 |---|---|
 | 과정 | SSAFY 14기 자율 프로젝트, 6인 팀 (본선 발표 2026-05-26–27) |
 | 주제 | 무인 공장 보안을 위한 AI 자율 순찰 로봇: 고령화된 보안 인력의 감시 부담을 줄이는 협업형 경비 로봇 |
-| 본인 역할 | **강화학습(RL)**: Isaac Sim 학습 환경, 보상 설계, Sim-to-Real(System Identification, Domain Randomization), 실기 배포 스펙<br>**VLA**: 카메라 영상과 자연어 명령 기반 주행 연동<br>**하드웨어 전장 설계**: 모터·센서·배터리·Jetson 전원과 배선 구성 |
+| 본인 역할 | 강화학습(RL), VLA, 하드웨어 전장 설계 |
 | 팀 구성 | 하드웨어·회로·PCB, 펌웨어(ESP-IDF, micro-ROS), 강화학습, VLA, 웹 대시보드 |
 
 <p align="center"><img src="media/slide_title.jpg" width="49%" alt="X-STRIX"> <img src="media/slide_robot.jpg" width="49%" alt="X-STRIX robot"></p>
 
-### 하드웨어 (전장 설계 담당)
+### 하드웨어
 
 | 구성 | 부품 |
 |---|---|
@@ -90,9 +90,9 @@ Reinforcement-learning balance and driving policy for the two-wheel-legged patro
 
 결과적으로 실기에서 균형을 유지하며 주행했고, **오르막·내리막 15°와 계단 8 cm**를 통과했습니다.
 
-## VLA (본인 참여)
+## VLA
 
-디지털 기기에 익숙하지 않은 고령 경비 인력도 쓸 수 있도록 **언어 기반 인터페이스**를 넣었습니다. NaVILA 기반으로 로봇 카메라 영상과 자연어 명령(예: "복도 끝 흰색 의자 근처까지 이동한 뒤 멈춰")을 받아 다음 행동(예: "오른쪽으로 45° 회전")을 정하고, 이를 보정해 로봇 주행 명령으로 바꿉니다.
+NaVILA 기반으로 카메라 영상과 자연어 명령을 받아 로봇 주행 명령으로 바꿉니다.
 
 <p align="center"><img src="media/slide_vla_demo.jpg" width="70%" alt="VLA demo"></p>
 
