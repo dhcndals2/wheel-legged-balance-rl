@@ -1,6 +1,6 @@
 # X-STRIX: Wheel-Legged Patrol Robot RL
 
-**무인 공장 보안을 위한 AI 자율 순찰 로봇 X-STRIX의 이륜 다리(wheel-legged) 균형·주행 강화학습** (SSAFY 14기 자율 프로젝트, 2026-03–05, 본인 담당: RL)
+**무인 공장 보안을 위한 AI 자율 순찰 로봇 X-STRIX의 이륜 다리(wheel-legged) 균형·주행 강화학습** (SSAFY 14기 자율 프로젝트, 2026-03–05, 본인 담당: RL · VLA · 전장 설계)
 
 Reinforcement-learning balance and driving policy for the two-wheel-legged patrol robot X-STRIX, trained in IsaacLab, transferred to the real robot with system identification and domain randomization, and checked on 15° slopes and 8 cm steps.
 
@@ -35,12 +35,12 @@ Reinforcement-learning balance and driving policy for the two-wheel-legged patro
 |---|---|
 | 과정 | SSAFY 14기 자율 프로젝트, 6인 팀 (본선 발표 2026-05-26–27) |
 | 주제 | 무인 공장 보안을 위한 AI 자율 순찰 로봇: 고령화된 보안 인력의 감시 부담을 줄이는 협업형 경비 로봇 |
-| 본인 역할 | **강화학습(RL)**: Isaac Sim 학습 환경, 보상 설계, Sim-to-Real(System Identification, Domain Randomization), 실기 배포 스펙 |
+| 본인 역할 | **강화학습(RL)**: Isaac Sim 학습 환경, 보상 설계, Sim-to-Real(System Identification, Domain Randomization), 실기 배포 스펙<br>**VLA**: 카메라 영상과 자연어 명령 기반 주행 연동<br>**하드웨어 전장 설계**: 모터·센서·배터리·Jetson 전원과 배선 구성 |
 | 팀 구성 | 하드웨어·회로·PCB, 펌웨어(ESP-IDF, micro-ROS), 강화학습, VLA, 웹 대시보드 |
 
 <p align="center"><img src="media/slide_title.jpg" width="49%" alt="X-STRIX"> <img src="media/slide_robot.jpg" width="49%" alt="X-STRIX robot"></p>
 
-### 하드웨어
+### 하드웨어 (전장 설계 담당)
 
 | 구성 | 부품 |
 |---|---|
@@ -90,12 +90,15 @@ Reinforcement-learning balance and driving policy for the two-wheel-legged patro
 
 결과적으로 실기에서 균형을 유지하며 주행했고, **오르막·내리막 15°와 계단 8 cm**를 통과했습니다.
 
-## 팀 시스템 (참고)
+## VLA (본인 참여)
 
-- **VLA:** NaVILA 기반으로 카메라 영상과 자연어 명령("복도 끝 흰색 의자 근처까지 이동한 뒤 멈춰")을 받아 다음 행동을 정하고 로봇을 움직입니다.
-- **웹 대시보드:** SIFT 특징점 매칭으로 로봇 위치를 판별하고(데이터 보강 후 정확도 51.4% → 78.1%), 화재·사람·무기 감지 모델 3개의 추론을 병합해 처리 시간을 약 3배 줄였습니다.
+디지털 기기에 익숙하지 않은 고령 경비 인력도 쓸 수 있도록 **언어 기반 인터페이스**를 넣었습니다. NaVILA 기반으로 로봇 카메라 영상과 자연어 명령(예: "복도 끝 흰색 의자 근처까지 이동한 뒤 멈춰")을 받아 다음 행동(예: "오른쪽으로 45° 회전")을 정하고, 이를 보정해 로봇 주행 명령으로 바꿉니다.
 
 <p align="center"><img src="media/slide_vla_demo.jpg" width="70%" alt="VLA demo"></p>
+
+## 팀 시스템 (참고)
+
+- **웹 대시보드:** SIFT 특징점 매칭으로 로봇 위치를 판별하고(데이터 보강 후 정확도 51.4% → 78.1%), 화재·사람·무기 감지 모델 3개의 추론을 병합해 처리 시간을 약 3배 줄였습니다.
 
 ## 코드 구성
 
