@@ -4,6 +4,13 @@
 
 Reinforcement-learning balance and driving policy for a two-wheel-legged robot (Flamingo Light type) in IsaacLab, checked in MuJoCo and specified for Jetson Orin Nano deployment.
 
+<p align="center">
+  <img src="media/final_run.gif" width="48%" alt="Final run: slopes and stairs">
+  <img src="media/isaac_sim.gif" width="30%" alt="Isaac Sim">
+  <img src="media/sim2real.gif" width="16%" alt="Sim2real">
+</p>
+<p align="center"><sub>최종 주행 (2배속) · Isaac Sim 학습 정책 · 실기 sim2real</sub></p>
+
 ## 🎬 영상
 
 <table>
