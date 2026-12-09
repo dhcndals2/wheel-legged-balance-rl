@@ -1,6 +1,6 @@
 # X-STRIX: Wheel-Legged Patrol Robot RL
 
-**무인 공장 보안을 위한 AI 자율 순찰 로봇 X-STRIX의 이륜 다리(wheel-legged) 균형·주행 강화학습** (SSAFY 14기 자율 프로젝트, 2026-03–05, 본인 담당: RL · VLA · 전장 설계)
+**무인 공장 보안을 위한 AI 자율 순찰 로봇 X-STRIX의 이륜 다리(wheel-legged) 균형·주행 강화학습** (SSAFY 14기 자율 프로젝트, 2026-04–05, 본인 담당: RL · VLA · 전장 설계)
 
 Reinforcement-learning balance and driving policy for the two-wheel-legged patrol robot X-STRIX, trained in IsaacLab, transferred to the real robot with system identification and domain randomization, and checked on 15° slopes and 8 cm steps.
 
